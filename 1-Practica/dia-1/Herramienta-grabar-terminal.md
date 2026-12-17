@@ -1,8 +1,8 @@
->	Herramienta para grabar la terminal
+##	Herramienta para grabar la terminal
 
 [termtosvg](https://nbedos.github.io/termtosvg/)
 
-> Instalacion 
+## Instalacion 
 
 ```bash
 
@@ -10,7 +10,7 @@ sudo apt update && sudo apt install termtosvg -y
 
 ```
 
->	Uso
+##	Uso
 
 ```bash
 
@@ -18,7 +18,7 @@ termtosvg animacion.svg
 
 ```
 
-#       Finalizar
+##       Finalizar
 
 ```bash
 
