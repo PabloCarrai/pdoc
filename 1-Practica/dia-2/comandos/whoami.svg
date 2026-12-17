@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="terminal" baseProfile="full" viewBox="0 0 1608 563" width="1608" version="1.1">
+    <defs>
+        <termtosvg:template_settings xmlns:termtosvg="https://github.com/nbedos/termtosvg">
+            <termtosvg:screen_geometry columns="201" rows="33"/>
+            <termtosvg:animation type="css"/>
+        </termtosvg:template_settings>
+        <style type="text/css" id="generated-style"><![CDATA[#screen {
+                font-family: 'DejaVu Sans Mono', monospace;
+                font-style: normal;
+                font-size: 14px;
+            }
+
+        text {
+            dominant-baseline: text-before-edge;
+            white-space: pre;
+        }
+    
+            :root {
+                --animation-duration: 7583ms;
+            }
+
+            @keyframes roll {
+                0.000%{transform:translateY(0px)}
+8.625%{transform:translateY(-578px)}
+10.735%{transform:translateY(-1156px)}
+13.900%{transform:translateY(-1734px)}
+16.313%{transform:translateY(-2312px)}
+18.212%{transform:translateY(-2890px)}
+20.309%{transform:translateY(-3468px)}
+40.367%{transform:translateY(-4046px)}
+40.459%{transform:translateY(-4624px)}
+40.472%{transform:translateY(-5202px)}
+68.654%{transform:translateY(-5780px)}
+72.913%{transform:translateY(-6358px)}
+74.773%{transform:translateY(-6936px)}
+77.199%{transform:translateY(-7514px)}
+86.813%{transform:translateY(-8092px)}
+100.000%{transform:translateY(-8092px)}
+            }
+
+            #screen_view {
+                animation-duration: 7583ms;
+                animation-iteration-count:infinite;
+                animation-name:roll;
+                animation-timing-function: steps(1,end);
+                animation-fill-mode: forwards;
+            }
+        ]]></style>
+        <style type="text/css" id="user-style">
+            /* The colors defined below are the default 16 colors used for rendering text of the terminal. Adjust
+               them as needed.
+               PowerShell colors based on https://en.wikipedia.org/wiki/ANSI_escape_code#Colors */
+            .foreground {fill: #cccccc;}
+            .background {fill: #0c0c0c;}
+            .color0 {fill: #0c0c0c;}
+            .color1 {fill: #c50f1f;}
+            .color2 {fill: #13a10e;}
+            .color3 {fill: #c19c00;}
+            .color4 {fill: #0037da;}
+            .color5 {fill: #881798;}
+            .color6 {fill: #3a96dd;}
+            .color7 {fill: #cccccc;}
+            .color8 {fill: #767676;}
+            .color9 {fill: #e74856;}
+            .color10 {fill: #16c60c;}
+            .color11 {fill: #f9f1a5;}
+            .color12 {fill: #3b78ff;}
+            .color13 {fill: #b4009e;}
+            .color14 {fill: #61d6d6;}
+            .color15 {fill: #f2f2f2;}
+        </style>
+    </defs>
+    <svg id="screen" width="1608" height="561" viewBox="0 0 1608 561" preserveAspectRatio="xMidYMin slice">
+    <rect class="background" height="100%" width="100%" x="0" y="0"/><defs><g id="g1"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="16" class="foreground">$ </text><text x="336" textLength="8" class="background"> </text></g><g id="g2"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="24" class="foreground">$ w</text><text x="344" textLength="8" class="background"> </text></g><g id="g3"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="32" class="foreground">$ wh</text><text x="352" textLength="8" class="background"> </text></g><g id="g4"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="40" class="foreground">$ who</text><text x="360" textLength="8" class="background"> </text></g><g id="g5"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="48" class="foreground">$ whoa</text><text x="368" textLength="8" class="background"> </text></g><g id="g6"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="56" class="foreground">$ whoam</text><text x="376" textLength="8" class="background"> </text></g><g id="g7"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="64" class="foreground">$ whoami</text><text x="384" textLength="8" class="background"> </text></g><g id="g8"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="64" class="foreground">$ whoami</text></g><g id="g9"><text x="0" textLength="8" class="background"> </text></g><g id="g10"><text x="0" textLength="16" class="foreground">ed</text></g><g id="g11"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="24" class="foreground">$ e</text><text x="344" textLength="8" class="background"> </text></g><g id="g12"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="32" class="foreground">$ ex</text><text x="352" textLength="8" class="background"> </text></g><g id="g13"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="40" class="foreground">$ exi</text><text x="360" textLength="8" class="background"> </text></g><g id="g14"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="48" class="foreground">$ exit</text><text x="368" textLength="8" class="background"> </text></g><g id="g15"><text x="0" textLength="56" font-weight="bold" class="color10">ed@dia2</text><text x="56" textLength="8" class="foreground">:</text><text x="64" textLength="256" font-weight="bold" class="color12">~/pdoc/1-Practica/dia-2/comandos</text><text x="320" textLength="48" class="foreground">$ exit</text></g><g id="g16"><text x="0" textLength="32" class="foreground">exit</text></g></defs><g id="screen_view"><g><rect x="336" y="0" width="8" height="17" class="foreground"/><use xlink:href="#g1" y="0"/></g><g><rect x="344" y="578" width="8" height="17" class="foreground"/><use xlink:href="#g2" y="578"/></g><g><rect x="352" y="1156" width="8" height="17" class="foreground"/><use xlink:href="#g3" y="1156"/></g><g><rect x="360" y="1734" width="8" height="17" class="foreground"/><use xlink:href="#g4" y="1734"/></g><g><rect x="368" y="2312" width="8" height="17" class="foreground"/><use xlink:href="#g5" y="2312"/></g><g><rect x="376" y="2890" width="8" height="17" class="foreground"/><use xlink:href="#g6" y="2890"/></g><g><rect x="384" y="3468" width="8" height="17" class="foreground"/><use xlink:href="#g7" y="3468"/></g><g><use xlink:href="#g8" y="4046"/><rect x="0" y="4063" width="8" height="17" class="foreground"/><use xlink:href="#g9" y="4063"/></g><g><use xlink:href="#g8" y="4624"/><use xlink:href="#g10" y="4641"/><rect x="0" y="4658" width="8" height="17" class="foreground"/><use xlink:href="#g9" y="4658"/></g><g><use xlink:href="#g8" y="5202"/><use xlink:href="#g10" y="5219"/><rect x="336" y="5236" width="8" height="17" class="foreground"/><use xlink:href="#g1" y="5236"/></g><g><use xlink:href="#g8" y="5780"/><use xlink:href="#g10" y="5797"/><rect x="344" y="5814" width="8" height="17" class="foreground"/><use xlink:href="#g11" y="5814"/></g><g><use xlink:href="#g8" y="6358"/><use xlink:href="#g10" y="6375"/><rect x="352" y="6392" width="8" height="17" class="foreground"/><use xlink:href="#g12" y="6392"/></g><g><use xlink:href="#g8" y="6936"/><use xlink:href="#g10" y="6953"/><rect x="360" y="6970" width="8" height="17" class="foreground"/><use xlink:href="#g13" y="6970"/></g><g><use xlink:href="#g8" y="7514"/><use xlink:href="#g10" y="7531"/><rect x="368" y="7548" width="8" height="17" class="foreground"/><use xlink:href="#g14" y="7548"/></g><g><use xlink:href="#g8" y="8092"/><use xlink:href="#g10" y="8109"/><use xlink:href="#g15" y="8126"/><use xlink:href="#g16" y="8143"/><rect x="0" y="8160" width="8" height="17" class="foreground"/><use xlink:href="#g9" y="8160"/></g></g></svg>
+</svg>
