@@ -1,0 +1,2 @@
+# De donde parto?
+tengo varios documentos que fui encontrando como para ir tirando mis primeras practicas. La verdad es que en su momento busque como loco y no di con lo que encontre ahora. Pero voy a intentar ir por los 90 dias de   [90daysdevops](https://90daysdevops.295devops.com). La verdad que me gusto como esta armado. Y si ya se me van a decir tendrias que armarte un fork del proyecto. No, quiero hacerlo diferente. 
