@@ -17,3 +17,11 @@ sudo apt update && sudo apt install termtosvg -y
 termtosvg animacion.svg
 
 ```
+
+#       Finalizar
+
+```bash
+
+exit
+
+```
